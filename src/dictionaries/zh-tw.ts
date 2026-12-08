@@ -2,8 +2,8 @@ import type { Dictionary } from "./en";
 
 const zhTw: Dictionary = {
   site: {
-    description: "Liangyu Chen 打造創意製作所需的 pipeline 工具、AI 影像工作流程與後端系統。",
-    twitterDescription: "Liangyu Chen 的個人網站：軟體工程師、寫作者與創作者。",
+    description: "Lane C. 打造創意製作所需的 pipeline 工具、AI 影像工作流程與後端系統。",
+    twitterDescription: "Lane C. 的個人網站：軟體工程師、寫作者與創作者。",
     jobTitle: "軟體工程師",
   },
   nav: {
@@ -20,8 +20,7 @@ const zhTw: Dictionary = {
   },
   footer: {
     marquee: "pipeline 工具 — USD — python — 3D — AI 影像 — 後端系統 — 創意科技",
-    name: "liangyu chen",
-    email: "email",
+    name: "Lane C.",
   },
   cursor: {
     read: "閱讀",

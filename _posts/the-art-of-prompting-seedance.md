@@ -4,7 +4,7 @@ excerpt: "Notes from testing Seedance on how text, playblasts, and keyframes tra
 coverImage: "/assets/blog/the-art-of-prompting-seedance/cover.png"
 date: "2026-08-12T18:52:04.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/the-art-of-prompting-seedance/cover.png"

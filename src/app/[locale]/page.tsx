@@ -9,14 +9,14 @@ import { ParallaxImage } from "@/app/_components/motion/parallax-image";
 import { Loader } from "@/app/_components/motion/loader";
 import { getDictionary } from "@/dictionaries";
 import { getAllPosts } from "@/lib/api";
-import { SITE_URL } from "@/lib/constants";
+import { GITHUB_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from "@/lib/constants";
 import { alternatesFor, localePath, type Locale } from "@/lib/i18n";
 
 type Props = { params: { locale: Locale } };
 
 export function generateMetadata({ params: { locale } }: Props): Metadata {
   return {
-    title: { absolute: "Liangyu Chen" },
+    title: { absolute: SITE_NAME },
     description: getDictionary(locale).site.description,
     alternates: alternatesFor(SITE_URL, locale, "/"),
   };
@@ -84,11 +84,12 @@ export default function Home({ params: { locale } }: Props) {
         </Section>
 
         <Section label={t.home.contactLabel}>
-          <RevealText as="h2" className="display text-[clamp(3.5rem,9vw,9rem)]">{t.home.letsTalk}</RevealText>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <PillButton href="mailto:liangyu.chen.dev@gmail.com">liangyu.chen.dev@gmail.com</PillButton>
-            <PillButton href="https://github.com/liang256" external>github ↗</PillButton>
-            <PillButton href="https://www.linkedin.com/in/liang256/" external>linkedin ↗</PillButton>
+          <div id="contact">
+            <RevealText as="h2" className="display text-[clamp(3.5rem,9vw,9rem)]">{t.home.letsTalk}</RevealText>
+            <div className="mt-10 flex flex-wrap gap-3">
+              <PillButton href={GITHUB_URL} external>github ↗</PillButton>
+              <PillButton href={LINKEDIN_URL} external>linkedin ↗</PillButton>
+            </div>
           </div>
         </Section>
       </Container>

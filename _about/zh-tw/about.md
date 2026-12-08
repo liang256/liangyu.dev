@@ -1,6 +1,6 @@
-# 關於我 - Liang
+# 關於我 - Lane
 
-我是 Liang，一名在後端工程、工作流程自動化與創意科技交會處打造產品的開發者。我的經歷橫跨 VFX pipeline 工具、AI 輔助製作與獨立 SaaS——這些工作往往落在技術深度與特定領域限制交織的地方。
+我是 Lane，一名在後端工程、工作流程自動化與創意科技交會處打造產品的開發者。我的經歷橫跨 VFX pipeline 工具、AI 輔助製作與獨立 SaaS——這些工作往往落在技術深度與特定領域限制交織的地方。
 
 # 我在做什麼
 
@@ -33,4 +33,4 @@ Pixar 與宮崎駿塑造了我對敘事與工藝的感受；《貓湯》、《�
 
 # 聯絡
 
-如果你正在打造 pipeline 工具、想在產品中加入 AI 或金流、在找有明確風格的 AI 視覺，或在創意科技中思考一個困難的技術問題——我很有興趣聊聊。歡迎寄信到 [liangyu.chen.dev@gmail.com](mailto:liangyu.chen.dev@gmail.com)。你可以在 [GitHub](https://github.com/liang256) 找到我的程式碼，在[部落格](/zh-tw/posts)讀到我的文章。
+如果你正在打造 pipeline 工具、想在產品中加入 AI 或金流、在找有明確風格的 AI 視覺，或在創意科技中思考一個困難的技術問題——我很有興趣聊聊。歡迎透過 [LinkedIn](https://www.linkedin.com/in/liang256/) 與我聯絡。你可以在 [GitHub](https://github.com/liang256) 找到我的程式碼，在[部落格](/zh-tw/posts)讀到我的文章。

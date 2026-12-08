@@ -1,8 +1,8 @@
 const en = {
   site: {
     description:
-      "Liangyu Chen builds pipeline tooling, AI-video workflows, and backend systems for creative production.",
-    twitterDescription: "Personal website of Liangyu Chen: software engineer, writer, and creator.",
+      "Lane C. builds pipeline tooling, AI-video workflows, and backend systems for creative production.",
+    twitterDescription: "Personal website of Lane C.: software engineer, writer, and creator.",
     jobTitle: "Software Engineer",
   },
   nav: {
@@ -19,8 +19,7 @@ const en = {
   },
   footer: {
     marquee: "pipeline tooling — USD — python — 3D — ai video — backend systems — creative tech",
-    name: "liangyu chen",
-    email: "email",
+    name: "Lane C.",
   },
   cursor: {
     read: "read",

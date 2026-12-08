@@ -4,7 +4,7 @@ excerpt: "We kept going in circles designing an asset system, until I realized w
 coverImage: "/assets/blog/what-is-an-asset/cover.png"
 date: "2026-11-04T06:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/what-is-an-asset/cover.png"

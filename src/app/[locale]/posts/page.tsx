@@ -7,7 +7,7 @@ import { ParallaxImage } from "@/app/_components/motion/parallax-image";
 import DateFormatter from "@/app/_components/date-formatter";
 import { getDictionary } from "@/dictionaries";
 import { getAllPosts } from "@/lib/api";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { alternatesFor, localePath, type Locale } from "@/lib/i18n";
 
 type Props = { params: { locale: Locale } };
@@ -18,8 +18,8 @@ export function generateMetadata({ params: { locale } }: Props): Metadata {
     title,
     description,
     alternates: alternatesFor(SITE_URL, locale, "/posts"),
-    openGraph: { title: `${title} | Liangyu Chen`, description },
-    twitter: { card: "summary_large_image", title: `${title} | Liangyu Chen`, description },
+    openGraph: { title: `${title} | ${SITE_NAME}`, description },
+    twitter: { card: "summary_large_image", title: `${title} | ${SITE_NAME}`, description },
   };
 }
 

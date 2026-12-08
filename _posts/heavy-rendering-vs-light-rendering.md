@@ -4,7 +4,7 @@ excerpt: 'When people ask “Which renderer is best — Maya, Blender, or Unreal
 coverImage: "/assets/blog/rendering/cover.png"
 date: "2025-08-26T12:35:07.322Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/rendering/cover.png"

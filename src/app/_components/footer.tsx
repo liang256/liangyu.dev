@@ -1,4 +1,5 @@
 import type { Dictionary } from "@/dictionaries";
+import { GITHUB_URL, LINKEDIN_URL } from "@/lib/constants";
 import Container from "./container";
 import { Marquee } from "./motion/marquee";
 
@@ -6,10 +7,8 @@ type Props = { footer: Dictionary["footer"] };
 
 export function Footer({ footer }: Props) {
   const social = [
-    { name: footer.email, href: "mailto:liangyu.chen.dev@gmail.com" },
-    { name: "github", href: "https://github.com/liang256" },
-    { name: "linkedin", href: "https://www.linkedin.com/in/liang256/" },
-    { name: "x", href: "https://x.com/LiangyuDev" },
+    { name: "github", href: GITHUB_URL },
+    { name: "linkedin", href: LINKEDIN_URL },
   ];
 
   return (
@@ -20,11 +19,7 @@ export function Footer({ footer }: Props) {
         <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
           {social.map((s) => (
             <li key={s.href}>
-              {s.href.startsWith("mailto:") ? (
-                <a href={s.href} className="opacity-60 hover:opacity-100">{s.name}</a>
-              ) : (
-                <a href={s.href} target="_blank" rel="noopener noreferrer" className="opacity-60 hover:opacity-100">{s.name} ↗</a>
-              )}
+              <a href={s.href} target="_blank" rel="noopener noreferrer" className="opacity-60 hover:opacity-100">{s.name} ↗</a>
             </li>
           ))}
         </ul>

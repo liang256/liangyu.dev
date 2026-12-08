@@ -1,6 +1,6 @@
 # liangyu.dev
 
-A personal website and blog built with Next.js, TypeScript, and Tailwind CSS.
+Personal site of Lane C. A portfolio and blog built with Next.js, TypeScript, and Tailwind CSS.
 
 This statically generated site showcases blog posts, projects, and personal content using Markdown files as the data source.
 
@@ -67,7 +67,7 @@ npm run new-post
 This will prompt you for:
 - Post title (required)
 - Post excerpt (optional)
-- Author name (defaults to "Liang")
+- Author name (defaults to "Lane")
 
 The script automatically:
 - Generates a URL-friendly slug from the title

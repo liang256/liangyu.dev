@@ -4,7 +4,7 @@ import { IndexRow } from "@/app/_components/index-row";
 import { RevealText } from "@/app/_components/motion/reveal-text";
 import { projectsData } from "@/app/data/project-data";
 import { getDictionary } from "@/dictionaries";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { alternatesFor, localePath, type Locale } from "@/lib/i18n";
 
 type Props = { params: { locale: Locale } };
@@ -15,8 +15,8 @@ export function generateMetadata({ params: { locale } }: Props): Metadata {
     title,
     description,
     alternates: alternatesFor(SITE_URL, locale, "/work"),
-    openGraph: { title: `${title} | Liangyu Chen`, description },
-    twitter: { card: "summary_large_image", title: `${title} | Liangyu Chen`, description },
+    openGraph: { title: `${title} | ${SITE_NAME}`, description },
+    twitter: { card: "summary_large_image", title: `${title} | ${SITE_NAME}`, description },
   };
 }
 

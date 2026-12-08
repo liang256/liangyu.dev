@@ -4,7 +4,7 @@ excerpt: "Rust string operations with examples"
 coverImage: "/assets/blog/rust-string-101/cover.jpg"
 date: "2022-04-13T23:28:05"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/rust-string-101/cover.jpg"

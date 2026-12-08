@@ -4,7 +4,7 @@ excerpt: "NVIDIA’s Omniverse isn’t here to replace your tools; it’s a powe
 coverImage: "/assets/blog/nvidia-omniverse-a-technical-director's-perspective/cover.png"
 date: "2024-10-30T12:28:05"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/nvidia-omniverse-a-technical-director's-perspective/cover.png"
