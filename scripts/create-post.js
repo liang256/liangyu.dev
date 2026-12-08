@@ -37,7 +37,7 @@ async function createPost() {
     }
 
     const excerpt = await question('Post excerpt (optional): ');
-    const authorName = await question('Author name (default: Liang): ') || 'Liang';
+    const authorName = await question('Author name (default: Lane): ') || 'Lane';
     
     const slug = slugify(title);
     const date = getCurrentDateTime();
@@ -113,7 +113,7 @@ Usage: node scripts/create-post.js
 This script will prompt you for:
 - Post title (required)
 - Post excerpt (optional) 
-- Author name (default: Liang)
+- Author name (default: Lane)
 
 It will create:
 - A new markdown file in _posts/

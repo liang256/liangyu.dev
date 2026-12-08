@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/dictionaries";
 import { getAllPosts, getPostBySlug, getPostSlugs } from "@/lib/api";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { HTML_LANG, OG_LOCALE, alternatesFor, localePath, type Locale } from "@/lib/i18n";
 import markdownToHtml from "@/lib/markdownToHtml";
 import Container from "@/app/_components/container";
@@ -84,7 +84,7 @@ export default async function Post({ params }: Params) {
     },
     publisher: {
       "@type": "Person",
-      name: "Liangyu Chen",
+      name: SITE_NAME,
       url: SITE_URL,
     },
     mainEntityOfPage: {

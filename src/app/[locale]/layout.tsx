@@ -1,5 +1,5 @@
 import Footer from "@/app/_components/footer";
-import { HOME_OG_IMAGE_URL, SITE_URL } from "@/lib/constants";
+import { HOME_OG_IMAGE_URL, GITHUB_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from "@/lib/constants";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import { HTML_LANG, LOCALES, OG_LOCALE, alternatesFor, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
@@ -28,21 +28,21 @@ export function generateMetadata({ params: { locale } }: Props): Metadata {
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      default: "Liangyu Chen",
-      template: "%s | Liangyu Chen",
+      default: SITE_NAME,
+      template: `%s | ${SITE_NAME}`,
     },
     description: dict.site.description,
     alternates: alternatesFor(SITE_URL, locale, "/"),
     openGraph: {
       type: "website",
       url: SITE_URL,
-      siteName: "Liangyu Chen",
+      siteName: SITE_NAME,
       locale: OG_LOCALE[locale],
       images: [HOME_OG_IMAGE_URL],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Liangyu Chen",
+      title: SITE_NAME,
       description: dict.site.twitterDescription,
       images: [HOME_OG_IMAGE_URL],
     },
@@ -56,15 +56,15 @@ function jsonLdFor(locale: Locale) {
       {
         "@type": "WebSite",
         url: SITE_URL,
-        name: "Liangyu Chen",
+        name: SITE_NAME,
         inLanguage: Object.values(HTML_LANG),
       },
       {
         "@type": "Person",
-        name: "Liangyu Chen",
+        name: SITE_NAME,
         url: SITE_URL,
         jobTitle: getDictionary(locale).site.jobTitle,
-        sameAs: [] as string[],
+        sameAs: [GITHUB_URL, LINKEDIN_URL],
       },
     ],
   };

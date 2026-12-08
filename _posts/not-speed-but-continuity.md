@@ -4,7 +4,7 @@ excerpt: "Everyone is building faster AI tools. That's the wrong problem. The re
 coverImage: "/assets/blog/not-speed-but-continuity/cover.png"
 date: "2026-05-22T09:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/not-speed-but-continuity/cover.png"

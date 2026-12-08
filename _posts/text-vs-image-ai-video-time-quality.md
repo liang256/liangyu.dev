@@ -4,7 +4,7 @@ excerpt: "Text-based generation is cheap to start but gets expensive fast. Image
 coverImage: "/assets/blog/text-vs-image-ai-video-time-quality/cover.png"
 date: "2026-11-04T04:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/text-vs-image-ai-video-time-quality/cover.png"

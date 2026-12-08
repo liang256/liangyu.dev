@@ -3,8 +3,8 @@ import type { Dictionary } from "./en";
 const ja: Dictionary = {
   site: {
     description:
-      "Liangyu Chen は、クリエイティブ制作のためのパイプラインツール、AI 映像ワークフロー、バックエンドシステムを開発しています。",
-    twitterDescription: "Liangyu Chen の個人サイト：ソフトウェアエンジニア、書き手、つくり手。",
+      "Lane C. は、クリエイティブ制作のためのパイプラインツール、AI 映像ワークフロー、バックエンドシステムを開発しています。",
+    twitterDescription: "Lane C. の個人サイト：ソフトウェアエンジニア、書き手、つくり手。",
     jobTitle: "ソフトウェアエンジニア",
   },
   nav: {
@@ -21,8 +21,7 @@ const ja: Dictionary = {
   },
   footer: {
     marquee: "パイプラインツール — USD — python — 3D — AI 映像 — バックエンド — クリエイティブテック",
-    name: "liangyu chen",
-    email: "メール",
+    name: "Lane C.",
   },
   cursor: {
     read: "読む",

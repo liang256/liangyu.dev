@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/dictionaries";
 import { getWorkBySlug, getWorkSlugs } from "@/lib/work";
-import { SITE_URL } from "@/lib/constants";
+import { GITHUB_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from "@/lib/constants";
 import { HTML_LANG, OG_LOCALE, alternatesFor, localePath, type Locale } from "@/lib/i18n";
 import markdownToHtml from "@/lib/markdownToHtml";
 import Container from "@/app/_components/container";
@@ -95,7 +95,7 @@ export default async function WorkDetail({ params }: Params) {
     ...(work.liveUrl ? { sameAs: work.liveUrl } : {}),
     author: {
       "@type": "Person",
-      name: "Liangyu Chen",
+      name: SITE_NAME,
       url: SITE_URL,
     },
   };
@@ -131,7 +131,7 @@ export default async function WorkDetail({ params }: Params) {
                 <PillButton href={work.liveUrl} external>
                   {work.liveLabel ?? t.work.visitLive}
                 </PillButton>
-                <PillButton href="mailto:liangyu.chen.dev@gmail.com">{t.common.getInTouch}</PillButton>
+                <PillButton href={LINKEDIN_URL} external>{t.common.getInTouch}</PillButton>
               </div>
             )}
           </header>
@@ -143,10 +143,8 @@ export default async function WorkDetail({ params }: Params) {
             {work.cta ?? t.work.cta}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <PillButton href="mailto:liangyu.chen.dev@gmail.com">liangyu.chen.dev@gmail.com</PillButton>
-            <PillButton href="https://www.linkedin.com/in/liang256/" external>
-              linkedin ↗
-            </PillButton>
+            <PillButton href={GITHUB_URL} external>github ↗</PillButton>
+            <PillButton href={LINKEDIN_URL} external>linkedin ↗</PillButton>
           </div>
         </section>
         <section className="border-t border-line pt-10">

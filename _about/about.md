@@ -1,6 +1,6 @@
-# About Me - Liang
+# About Me - Lane
 
-I'm Liang, a developer who builds at the intersection of backend engineering, workflow automation, and creative technology. My background spans VFX pipeline tooling, AI-assisted production, and indie SaaS — work that tends to live where technical depth meets domain-specific constraints.
+I'm Lane, a developer who builds at the intersection of backend engineering, workflow automation, and creative technology. My background spans VFX pipeline tooling, AI-assisted production, and indie SaaS — work that tends to live where technical depth meets domain-specific constraints.
 
 # What I Do
 
@@ -33,4 +33,4 @@ Pixar and Hayao Miyazaki shaped my sense of story and craft; Cat Soup, Over the 
 
 # Connect
 
-If you're building pipeline tools, adding AI or payments to a product, looking for AI visuals with a clear point of view, or thinking through a hard technical problem in creative tech — I'm interested. Email me at [liangyu.chen.dev@gmail.com](mailto:liangyu.chen.dev@gmail.com). You can find my code on [GitHub](https://github.com/liang256) and my writing on [the blog](/posts).
+If you're building pipeline tools, adding AI or payments to a product, looking for AI visuals with a clear point of view, or thinking through a hard technical problem in creative tech — I'm interested. Reach me on [LinkedIn](https://www.linkedin.com/in/liang256/). You can find my code on [GitHub](https://github.com/liang256) and my writing on [the blog](/posts).

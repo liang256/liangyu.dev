@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { SITE_GIVEN_NAME } from "@/lib/constants";
 import { gsap, useGSAP } from "./gsap";
 
 export function Loader() {
@@ -37,7 +38,7 @@ export function Loader() {
 
   return (
     <div ref={root} aria-hidden className="loader-overlay fixed inset-0 z-[100] items-center justify-center bg-bg text-fg">
-      <span className="display text-[clamp(3rem,10vw,8rem)]">liangyu’</span>
+      <span className="display text-[clamp(3rem,10vw,8rem)]">{SITE_GIVEN_NAME}</span>
       <span ref={count} className="label absolute bottom-6 right-4 text-sm text-fg md:right-8">100</span>
     </div>
   );

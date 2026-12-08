@@ -4,7 +4,7 @@ excerpt: "Everyone is writing about agentic coding. Almost no one is writing abo
 coverImage: "/og.png"
 date: "2026-07-06T09:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/og.png"

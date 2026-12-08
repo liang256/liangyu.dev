@@ -4,7 +4,7 @@ date: "2022-08-17T14:27:04"
 excerpt: "A practical guide to creating 2D slices in Go, from the naïve approach to contiguous memory layouts."
 coverImage: "/assets/blog/go-create-2d-matrix/cover.jpg"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/go-create-2d-matrix/cover.jpg"

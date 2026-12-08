@@ -4,7 +4,7 @@ excerpt: "How to control Seedance 2.5 references across motion, rendering, backg
 coverImage: "/assets/blog/controlling-seedance-2-5-one-source-one-dimension/cover.png"
 date: "2026-08-20T18:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/controlling-seedance-2-5-one-source-one-dimension/cover.png"

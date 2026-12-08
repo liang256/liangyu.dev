@@ -4,7 +4,7 @@ excerpt: "While DALL-E 3 excels in producing polished and refined images, it som
 coverImage: "/assets/blog/dalle2-is-better-than-dalle3-in-this-scenario/cover.png"
 date: "2024-06-20T12:35:07.322Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/dalle2-is-better-than-dalle3-in-this-scenario/cover.png"

@@ -4,7 +4,7 @@ excerpt: "AI video pipelines follow two competing philosophies: generate the fin
 coverImage: "/assets/blog/end-to-end-vs-hybrid-ai-video-pipelines/cover.png"
 date: "2026-08-12T20:00:00.000Z"
 author:
-  name: Liang
+  name: Lane
   picture: "/assets/blog/authors/cat_coffee.png"
 ogImage:
   url: "/assets/blog/end-to-end-vs-hybrid-ai-video-pipelines/cover.png"
